@@ -20,8 +20,8 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@astrojs/node": "^11.1.6",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/node": "^11.2.2",
     "@libsql/client": "^0.18.0",
     "@tailwindcss/vite": "^4.3.2",
     "astro": "^7.3.5",
